@@ -1,4 +1,4 @@
-LEFTOVERS uses three.js (https://threejs.org):
+LEFTOVERS contains three.js (https://threejs.org):
 
 The MIT License
 
@@ -21,3 +21,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+Two short formulas in the shaders are under the same MIT licence:
+- the tone curve "AgX": Copyright (c) 2024 Missing Deadlines (Benjamin Wrensch), https://iolite-engine.com/blog_posts/minimal_agx_implementation and https://www.shadertoy.com/view/cd3XWr
+- the distance to a round cone: Copyright (c) Inigo Quilez, https://iquilezles.org/articles/distfunctions/
+
+The letters, figures, sounds and words are our own. No typeface, picture or recording is inside.
