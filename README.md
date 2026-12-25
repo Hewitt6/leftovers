@@ -15,7 +15,7 @@ Click or tap a letter to take it, click its empty outline to put it back, pull t
 Every magnet, shadow and sound is made by code in the browser. No image files, no recordings, no trackers. Written with Claude Code; uses [three.js](https://threejs.org) and two short shader formulas (all MIT, see `licenses.txt`).
 
 ## Films
-- `trailer.mp4`: 31 seconds
-- `leftovers.mp4`: one minute of the game
+- `trailer.mp4`: 28 seconds
+- `leftovers.mp4`: 72 seconds of the game
 
 Picture and sound in both come out of the game itself.
